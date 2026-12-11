@@ -1,0 +1,33 @@
+{
+ "collected_at": "2026-12-11T01:39:13Z",
+ "licenses": {
+  "DevOps-Brasil/Vagas": {
+   "sha": "fde699fde805aff6826899b5bafae75bae1b4d10",
+   "spdx": "MIT"
+  },
+  "backend-br/vagas": {
+   "sha": "c90b32cfe770541df932d1ba371cd0f26b478181",
+   "spdx": "MIT"
+  },
+  "nerdzao/vagas": {
+   "sha": "9e5a0730a37256470b553a28c88b45b6f29ba4f5",
+   "spdx": "MIT"
+  }
+ },
+ "queries": {
+  "DevOps-Brasil/Vagas": "repo:DevOps-Brasil/Vagas is:issue created:2025-12-11..2026-12-10",
+  "backend-br/vagas": "repo:backend-br/vagas is:issue created:2025-12-11..2026-12-10",
+  "nerdzao/vagas": "repo:nerdzao/vagas is:issue created:2025-12-11..2026-12-10"
+ },
+ "skills": {
+  "commit": "6d1e9d1994c6ce851733e27fc2ddfbd497dfd29c",
+  "path": "skills.yaml",
+  "repo": "TheOpsNation/roadmaps",
+  "sha256": "1400b1a79fdf6f0208209b3990a80374b48ab38b3f8bdf41545128033cc823ae"
+ },
+ "snapshot_sha256": "6dfba9b882363dbcac5b92309a536b191d13b0422aa99c06e1fcdffaafe7dcf5",
+ "window": [
+  "2025-12-11",
+  "2026-12-10"
+ ]
+}
