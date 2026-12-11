@@ -4,22 +4,19 @@ Central de carreira para profissionais de Platform Engineering, DevOps, Cloud, S
 
 ## Módulos
 
-| Módulo | Finalidade |
+| Módulo | Situação |
 | --- | --- |
-| [Vacancies](vacancies/) | Empresas divulgam vagas e profissionais encontram oportunidades. |
-| [Me Contrata](me-contrata/) | Profissionais divulgam voluntariamente sua disponibilidade. |
-| [Market Radar](me-contrata/market-radar/) | Inteligência de mercado e orientação de carreira. |
+| [Vacancies](vacancies/) | Ativo: empresas divulgam vagas. |
+| [Market Radar](me-contrata/market-radar/) | Em preparação: análise de vagas. |
+| [Me Contrata](me-contrata/) | **Congelado:** não recebe perfis. |
 
 ## Como participar
 
 - [Publicar vaga](https://github.com/TheOpsNation/jobs/issues/new?template=job.yml)
-- [Publicar perfil](https://github.com/TheOpsNation/jobs/issues/new?template=me-contrata.yml)
-- [Consultar vagas](https://github.com/TheOpsNation/jobs/issues?q=is%3Aissue+is%3Aopen+label%3Avacancy+label%3Aapproved)
-- [Consultar profissionais](https://github.com/TheOpsNation/jobs/issues?q=is%3Aissue+is%3Aopen+label%3Atalent+label%3Aapproved)
+- [Consultar vagas aprovadas](https://github.com/TheOpsNation/jobs/issues?q=is%3Aissue+is%3Aopen+label%3Avacancy+label%3Aapproved)
 
-Todas as Issues ficam no repositório jobs. Os diretórios organizam documentação e futuros catálogos derivados. Labels `vacancy`, `talent` e `approved` serão configuradas pelos mantenedores; os filtros dependem delas.
-
-Não publique dados pessoais sensíveis, credenciais ou informações de terceiros. Perfis públicos são voluntários. Candidaturas ocorrem no canal oficial indicado.
+Não publique dados pessoais, currículos, credenciais ou informações de terceiros. Candidaturas ocorrem no canal oficial indicado na vaga.
 
 ## Status
-Em fundação; moderação, labels, sincronização e relatórios ainda precisam de implementação.
+
+Em fundação. Sincronização e relatórios ainda não existem.
