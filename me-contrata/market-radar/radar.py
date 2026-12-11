@@ -354,12 +354,12 @@ def write_review(path, rows):
     with path.open("w", encoding="utf-8-sig", newline="") as handle:
         sheet = csv.writer(handle, delimiter=";")
         sheet.writerow(["n", "url", "titulo", "alertas", "obrigatorias", "desejaveis", "citadas",
-                        "trechos", "incluir (s/n)", "correcoes"])
+                        "trechos", "incluir (s/n)", "ids errados", "ids faltando", "nivel errado (id=nivel)"])
         for number, row in enumerate(rows, 1):
             by_level = [", ".join(s for s, v in row["skills"].items() if v["level"] == level) for level in LEVELS]
             snippets = " | ".join(f"{s}: {v['snippet']}" for s, v in row["skills"].items())
             sheet.writerow([number, row["url"], cell(row["title"]), cell("; ".join(row["flags"])),
-                            *by_level, cell(snippets), "", ""])
+                            *by_level, cell(snippets), "", "", "", ""])
 
 
 def main(argv):

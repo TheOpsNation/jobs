@@ -111,6 +111,16 @@ class Rules(unittest.TestCase):
         self.assertEqual(len(radar.validate_skills(bad)), 3)
 
 
+class Sheet(unittest.TestCase):
+    def test_colunas_de_revisao(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = pathlib.Path(tmp) / "r.csv"
+            radar.write_review(path, [{"url": "u", "title": "t", "flags": [], "skills": {}}])
+            header, row = path.read_text(encoding="utf-8-sig").splitlines()
+            self.assertEqual(header.split(";")[-3:], ["ids errados", "ids faltando", "nivel errado (id=nivel)"])
+            self.assertEqual(len(header.split(";")), len(row.split(";")))
+
+
 class EndToEnd(unittest.TestCase):
     def test_mesmas_entradas_mesmo_resultado(self):
         with tempfile.TemporaryDirectory() as tmp:

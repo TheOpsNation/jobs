@@ -19,7 +19,7 @@ Não há raspagem de LinkedIn, Indeed ou Gupy. Perfis do Me Contrata não entram
 3. **Repostagem:** mesmo título e mesma empresa ou link, em até 60 dias, conta uma vez. Texto quase idêntico do mesmo autor é sinalizado para decisão humana.
 4. **Competências:** vocabulário em [`roadmaps/skills.yaml`](https://github.com/TheOpsNation/roadmaps/blob/main/skills.yaml), casado por palavra inteira.
 5. **Nível:** pela seção do anúncio: obrigatória, desejável ou citada. Benefícios e instruções de candidatura são ignorados.
-6. **Revisão:** uma pessoa confere cada vaga antes de qualquer número ser publicado.
+6. **Revisão:** uma pessoa confere cada vaga antes de qualquer número ser publicado, anotando ids errados, faltando e com nível errado. A precisão é 1 − (errados + nível errado) / marcações, com mínimo de 90%.
 7. **Como se mostra:** sempre `n de N`; percentual só com N de 30 ou mais; células com menos de 5 ficam ocultas; cada indicador aparece também sem o autor que mais publicou.
 
 Não haverá tendência mensal, faixa salarial nem afirmação sobre o mercado inteiro.
