@@ -1,0 +1,39 @@
+name: Me Contrata — divulgar perfil
+description: Divulgue voluntariamente sua disponibilidade profissional.
+title: "[Me Contrata] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Esta issue é pública, pesquisável e pode ser copiada. Não informe documentos, endereço residencial, telefone pessoal ou dados confidenciais. Fechar a issue não apaga seu conteúdo.
+  - type: input
+    id: role
+    attributes:
+      label: Especialidade e senioridade
+    validations:
+      required: true
+  - type: textarea
+    id: skills
+    attributes:
+      label: Competências e experiência profissional
+    validations:
+      required: true
+  - type: input
+    id: preferences
+    attributes:
+      label: Modalidade, contrato e localização ampla desejados
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Links profissionais públicos (opcional)
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Confirmação
+      options:
+        - label: Entendo que esta issue é pública e autorizo voluntariamente sua publicação no GitHub.
+          required: true
+        - label: Não incluí informações privadas ou dados de terceiros.
+          required: true
