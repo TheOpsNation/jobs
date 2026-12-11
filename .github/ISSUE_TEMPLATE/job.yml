@@ -1,0 +1,55 @@
+name: Publicar vaga
+description: Envie uma oportunidade para revisão da comunidade.
+title: "[Vaga] "
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Empresa
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Cargo e senioridade
+    validations:
+      required: true
+  - type: dropdown
+    id: modality
+    attributes:
+      label: Modalidade
+      options:
+        - Remoto
+        - Híbrido
+        - Presencial
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Localização e elegibilidade geográfica
+    validations:
+      required: true
+  - type: input
+    id: contract
+    attributes:
+      label: Tipo de contrato e remuneração (se divulgável)
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Descrição e requisitos técnicos
+    validations:
+      required: true
+  - type: input
+    id: application
+    attributes:
+      label: Link oficial para candidatura
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmação
+      options:
+        - label: A vaga é legítima e não inclui dados pessoais ou confidenciais.
+          required: true
