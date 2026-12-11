@@ -53,3 +53,5 @@ body:
       options:
         - label: A vaga é legítima e não inclui dados pessoais ou confidenciais.
           required: true
+        - label: Tenho autorização para divulgar este anúncio e permito que a OpsNation o exiba e o analise de forma agregada. O texto não recebe licença aberta.
+          required: true
