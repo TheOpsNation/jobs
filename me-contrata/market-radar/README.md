@@ -32,7 +32,7 @@ O `skills.yaml` está em [roadmaps](https://github.com/TheOpsNation/roadmaps/blo
 3. **Inclusão:** todas as do DevOps-Brasil; nos outros, as que têm termo de infraestrutura no título.
 4. **Repostagem:** mesmo título e mesma empresa ou link, em até 60 dias, conta uma vez. Texto quase idêntico do mesmo autor é sinalizado.
 5. **Competências:** vocabulário do `skills.yaml`, por palavra inteira.
-6. **Nível:** obrigatória, desejável ou citada, pela seção do anúncio.
+6. **Nível:** obrigatória, desejável ou citada, pela seção do anúncio. Benefícios e instruções de candidatura são ignorados.
 7. **Revisão:** uma pessoa confere cada vaga e anota ids errados, faltando e com nível errado. Precisão = 1 − (errados + nível errado) / marcações, com mínimo de 90%.
 8. **Exibição:** sempre `n de N`; percentual só com N de 30 ou mais; células com menos de 5 ficam ocultas; cada indicador aparece também sem o autor que mais publicou.
 
