@@ -3,11 +3,12 @@
 ## Vacancies
 1. Envie uma vaga pelo formulário de Issues.
 2. Mantenedores validam empresa, cargo, localização, modalidade, requisitos e link de candidatura.
-3. Classifique como `vacancy`; a vaga entra no catálogo somente se aberta e com `approved`.
-4. Atualizações e encerramentos devem ser registrados na própria issue.
+3. A vaga entra no catálogo somente se estiver aberta, com `vacancy` e `approved`.
+4. Editar o título ou o texto de uma vaga aprovada remove `approved`; ela volta para revisão.
+5. Atualizações e encerramentos devem ser registrados na própria issue.
 
 ## Me Contrata
-Perfis voluntários enviados pelo formulário próprio serão classificados como `talent`, revisados e aprovados antes de entrar no diretório. Não exigir dados pessoais sensíveis. Fechar o perfil quando não estiver mais disponível; fechamento não equivale a remoção do conteúdo público. Pedidos de retirada devem ser tratados pelos mantenedores.
+Congelado: nenhum perfil é recebido, aprovado ou indexado. Issues com dados pessoais devem ser removidas pelos mantenedores.
 
 ## Regras
 - Não publicar vagas fraudulentas, discriminatórias, duplicadas, links suspeitos, dados confidenciais ou de terceiros.

@@ -1,6 +1,7 @@
 name: Publicar vaga
 description: Envie uma oportunidade para revisão da comunidade.
 title: "[Vaga] "
+labels: ["vacancy"]
 body:
   - type: input
     id: company
